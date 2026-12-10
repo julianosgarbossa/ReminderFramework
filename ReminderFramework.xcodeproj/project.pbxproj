@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		3A9C705F30CB0F870015D937 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A9C6F7730CAE9D90015D937 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A9C6F7F30CAE9D90015D937;
+			remoteInfo = ReminderFramework;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		3A9C6F8030CAE9D90015D937 /* ReminderFramework.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ReminderFramework.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A9C6FD530CAEBAB0015D937 /* Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -120,6 +130,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				3A9C706030CB0F870015D937 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				3A9C6FD630CAEBAB0015D937 /* Example */,
@@ -202,6 +213,14 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3A9C706030CB0F870015D937 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A9C6F7F30CAE9D90015D937 /* ReminderFramework */;
+			targetProxy = 3A9C705F30CB0F870015D937 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		3A9C6F8730CAE9D90015D937 /* Debug */ = {

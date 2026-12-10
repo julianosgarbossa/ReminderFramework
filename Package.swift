@@ -16,7 +16,10 @@ let package = Package(
     targets: [
         .target(
             name: "ReminderFramework",
-            path: "ReminderFramework"
+            path: "ReminderFramework",
+            resources: [
+                .process("Resources")
+            ]
         )
     ]
 )

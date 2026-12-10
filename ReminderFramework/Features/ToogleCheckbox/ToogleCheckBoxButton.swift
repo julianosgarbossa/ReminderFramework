@@ -9,9 +9,26 @@ import UIKit
 
 public class ToogleCheckBoxButton: UIButton {
     private var isCheked: Bool = false
-    private let chekedImage = UIImage(named: "checkboxTrue")
-    private let unchekedImage = UIImage(named: "checkboxFalse")
-    
+    private static var imageBundle: Bundle {
+        #if SWIFT_PACKAGE
+        return .module
+        #else
+        return Bundle(for: ToogleCheckBoxButton.self)
+        #endif
+    }
+
+    private let chekedImage = UIImage(
+        named: "checkboxTrue",
+        in: ToogleCheckBoxButton.imageBundle,
+        compatibleWith: nil
+    )
+
+    private let unchekedImage = UIImage(
+        named: "checkboxFalse",
+        in: ToogleCheckBoxButton.imageBundle,
+        compatibleWith: nil
+    )
+
     @objc
     private func toogleCheckBox() {
         isCheked.toggle()
